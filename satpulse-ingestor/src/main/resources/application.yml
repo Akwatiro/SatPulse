@@ -1,0 +1,3 @@
+satnogs:
+  api:
+    base-url: https://network.satnogs.org
